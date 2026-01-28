@@ -1,0 +1,2 @@
+com.rollingstone.spdir.kc.auth.SpDirectoryFirstLoginProvisionerAuthenticatorFactory
+com.rollingstone.spdir.kc.auth.SpDirectoryPostLoginProvisionerAuthenticatorFactory
